@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UTM Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>UTM Generator</h1>
+
+        <section>
+            <h2>UTM Campaign</h2>
+            <label>Тип аудиторії:
+                <select id="audienceType">
+                    <option value="">—</option>
+                    <option value="retarget_site">Ретаргет (retarget_site)</option>
+                    <option value="lal_client">Лук-а-Лайк (lal_client)</option>
+                </select>
+            </label>
+            <label>Кастомне значення:
+                <input type="text" id="customValue">
+            </label>
+            <label>Гео:
+                <select id="geoSelect" class="searchable"></select>
+            </label>
+            <label>Куди лити трафік:
+                <select id="trafficTarget">
+                    <option value="lead_form">Лид-форма</option>
+                    <option value="quiz">Квиз</option>
+                    <option value="mes">Мессенджер</option>
+                    <option value="chat_bot">Чат-бот</option>
+                    <option value="site">Сайт</option>
+                    <option value="quizsite">Квиз на сайте</option>
+                </select>
+            </label>
+            <p><strong>utm_campaign:</strong> <span id="utmCampaignOutput"></span></p>
+        </section>
+
+        <section>
+            <h2>UTM Content</h2>
+            <label>Опис оголошення:
+                <input type="text" id="adDescription">
+            </label>
+            <label>Послуга:
+                <select id="serviceSelect" class="searchable"></select>
+            </label>
+            <label>Автор відео:
+                <select id="authorSelect" class="searchable"></select>
+                <input type="text" id="aiName" placeholder="Ім'я для AI" style="display:none;">
+            </label>
+            <label>Назва відео:
+                <input type="text" id="videoName">
+            </label>
+            <p><strong>utm_content:</strong> <span id="utmContentOutput"></span></p>
+        </section>
+    </div>
+</body>
+</html>
